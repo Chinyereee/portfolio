@@ -207,3 +207,46 @@ section { scroll-margin-top: 72px; }
 .wrap { max-width: 1760px; padding-left: clamp(1.5rem, 5vw, 5rem); padding-right: clamp(1.5rem, 5vw, 5rem); }
 .hero-grid { grid-template-columns: 1fr 1fr; }
 .hero-grid .hero-art { max-width: 780px; justify-self: end; }
+
+/* ── Round 7: new sections, consistent card images ── */
+.work-item .ph { border-radius: 10px; aspect-ratio: 16 / 10; }
+.work-item .ph img { object-fit: cover; object-position: top; }
+.split-body { max-width: 62ch; margin-top: 0.5rem; line-height: 1.7; color: var(--muted); }
+.split-meta { margin-top: 0.75rem; font-size: 0.82rem; color: var(--accent); }
+
+/* ── Round 8: no overlap on any phone width ── */
+html { -webkit-text-size-adjust: 100%; }
+body { overflow-x: clip; }
+.display, h2, .lede, .split-title, .split-body, .work-item p, .work-meta h3 { overflow-wrap: break-word; }
+.mail { overflow-wrap: anywhere; }
+.foot { flex-wrap: wrap; gap: 0.5rem 1rem; }
+.work-links { flex-wrap: wrap; }
+.hero-grid > * { min-width: 0; }
+
+@media (max-width: 960px) {
+  html { font-size: 110%; }
+}
+@media (max-width: 760px) {
+  html { font-size: 100%; }
+  section { padding-top: 4rem; scroll-margin-top: 60px; }
+  .hero { padding-top: 6.5rem; }
+  .site-nav .wrap { height: 60px; }
+  .links { gap: 1.1rem; }
+  .display { font-size: clamp(2rem, 9vw, 2.75rem); }
+  h2 { font-size: clamp(1.5rem, 6vw, 1.9rem); }
+  .btn { margin-top: 1.25rem; margin-right: 0.6rem; }
+  .btn-ghost { margin-left: 0; }
+  .mail { font-size: clamp(1.05rem, 5vw, 1.4rem); }
+  .tools li img, .tools li svg { width: 20px; height: 20px; }
+  .hero-grid { gap: 2rem; }
+  .hero-grid .hero-art { justify-self: stretch; max-width: 100%; }
+}
+@media (max-width: 480px) {
+  .tools { grid-template-columns: 1fr; }
+  .eyebrow { letter-spacing: 0.16em; }
+}
+@media (max-width: 360px) {
+  .brand { font-size: 1.15rem; }
+  .links { gap: 0.8rem; font-size: 0.8rem; }
+  .btn { padding: 0.7rem 1.2rem; }
+}

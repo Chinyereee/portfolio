@@ -24,10 +24,23 @@ export default function Home() {
               Focused on React, TypeScript, and Web3. I bridge the gap between heavy backend data
               structures and high-performance, accessible web systems.
             </p>
-            <a className="btn" href="#work">View my work</a>
+            <a className="btn" href="#work">View work</a>
             <a className="btn btn-ghost" href={CV} target="_blank" rel="noopener noreferrer">View CV</a>
           </div>
           <HeroArt />
+        </div>
+      </section>
+
+      <section id="work">
+        <div className="wrap">
+          <p className="eyebrow">Selected work</p>
+          <h2>Design and build, <em>side by side.</em></h2>
+          <div className="work-grid">
+            {projects.slice(0, 6).map((p, i) => <WorkItem key={p.slug} p={p} i={i} />)}
+          </div>
+          <Link href="/projects" className="btn btn-ghost" style={{ marginLeft: 0 }}>
+            View all projects →
+          </Link>
         </div>
       </section>
 
@@ -36,14 +49,9 @@ export default function Home() {
           <div className="split">
             <p className="eyebrow">Experience</p>
             <div>
-              <p className="split-date">May 2024 – Present</p>
-              <p className="split-title">Freelance Software Engineer</p>
-            </div>
-          </div>
-          <div className="split">
-            <p className="eyebrow">Community</p>
-            <div>
-              <p className="split-title">Women in DeFi</p>
+              <p className="split-date">2024 to present</p>
+              <p className="split-title">Independent Software Engineer</p>
+              <p className="split-body">Building Nova UI and NEAR DeFi Core.</p>
             </div>
           </div>
         </div>
@@ -71,16 +79,34 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="work">
+      <section id="research">
         <div className="wrap">
-          <p className="eyebrow">My work</p>
-          <h2>Design and build, <em>side by side.</em></h2>
-          <div className="work-grid">
-            {projects.slice(0, 6).map((p, i) => <WorkItem key={p.slug} p={p} i={i} />)}
+          <div className="split">
+            <p className="eyebrow">Bioinformatics and research</p>
+            <div>
+              <p className="split-date">May to Sept 2025</p>
+              <p className="split-title">Virtual Intern, Genomac Institute</p>
+              <p className="split-body">
+                Comparative genomic analysis of 10 multi-drug resistant Pseudomonas aeruginosa
+                strains across six countries, 345 resistance-related genes, manuscript submitted
+                for peer review.
+              </p>
+              <p className="split-meta">BV-BRC/PATRIC, Geneious, R</p>
+            </div>
           </div>
-          <Link href="/projects" className="btn btn-ghost" style={{ marginLeft: 0 }}>
-            View all projects →
-          </Link>
+        </div>
+      </section>
+
+      <section id="community">
+        <div className="wrap">
+          <div className="split">
+            <p className="eyebrow">Community</p>
+            <div>
+              <p className="split-date">2023 to present</p>
+              <p className="split-title">Women in DeFi</p>
+              <p className="split-body">Active member.</p>
+            </div>
+          </div>
         </div>
       </section>
 
