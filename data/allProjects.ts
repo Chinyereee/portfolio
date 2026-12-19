@@ -23,9 +23,8 @@ export const projects: Project[] = [
     name: "402 Found",
     desc: "x402-paywalled code migration. A free preflight check, an ethers.js v5-to-v6 codemod that opens a GitHub pull request, and payment that settles only once that pull request is open.",
     tags: ["React", "TypeScript", "Express", "x402"],
-    // TODO: add the live URL and the GitHub URL. The card hides a link until it has one.
-    primary: { text: "Live demo →", href: "" },
-    code: { href: "", aria: "402 Found source on GitHub" },
+    primary: { text: "Live demo →", href: "https://402found-wallet.vercel.app/" },
+    code: { href: "https://github.com/Chinyereee/x402-Agent", aria: "402 Found source on GitHub" },
   },
   {
     thumb: "09",
@@ -37,11 +36,8 @@ export const projects: Project[] = [
     name: "Flash Loan Arbitrage Route Lab",
     desc: "A read-only DeFi route-comparison interface that can fetch Ethereum and Solana quotes, show quote age and provider status, and expand per-hop amounts. Borrowing fees and gas costs are not connected, so it does not label gross output as profit. No transactions are sent.",
     tags: ["React", "TypeScript", "ethers.js", "Jupiter API", "DeFi"],
-    primary: {
-      text: "View repository →",
-      href: "https://github.com/Chinyereee/flash-loan-arbitrage",
-      aria: "Flash Loan Arbitrage source on GitHub",
-    },
+    primary: { text: "Live demo →", href: "https://flash-loan-arbitrage-three.vercel.app/" },
+    code: { href: "https://github.com/Chinyereee/flash-loan-arbitrage", aria: "Flash Loan Arbitrage source on GitHub" },
   },
   {
     thumb: "01",
@@ -66,11 +62,8 @@ export const projects: Project[] = [
     name: "NEAR DeFi Core",
     desc: "A cross-chain DeFi dashboard built for the NEAR Intents hackathon, Unstoppable DeFi track. It extends my flash loan router logic and DeFi tracker pipelines, with a Vite and React front end.",
     tags: ["React", "Vite", "NEAR Intents", "DeFi"],
-    primary: {
-      text: "View repository →",
-      href: "https://github.com/Chinyereee/near-defi-core",
-      aria: "NEAR DeFi Core source on GitHub",
-    },
+    primary: { text: "Live demo →", href: "https://near-defi-core.vercel.app/" },
+    code: { href: "https://github.com/Chinyereee/near-defi-core", aria: "NEAR DeFi Core source on GitHub" },
   },
   {
     thumb: "04",
