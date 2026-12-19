@@ -250,3 +250,6 @@ body { overflow-x: clip; }
   .links { gap: 0.8rem; font-size: 0.8rem; }
   .btn { padding: 0.7rem 1.2rem; }
 }
+
+/* ── Round 9: card images are 2:1 screenshots ── */
+.work-item .ph { aspect-ratio: 2 / 1; }
